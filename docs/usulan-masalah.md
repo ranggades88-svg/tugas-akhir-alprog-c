@@ -19,6 +19,7 @@ stok beras yang ia miliki sudah habis, dan beliau mengatakan juga bahwa :
 >“Jadi biasanya tuh saya lupangecek stok kayak barang misalnya juga kayak tisu nih, saya sering pakai kan nah tapi
 >gak ngecek nih udah sisa berapa nah lalu pas sudah habis kadang saya nggak sadar jadi pas habis,kadang kayak males
 >beli lagi gitu soalnya lumayan jauhkan ke Alfa”( Kata teman kost saya, saat saya tanyakan, 1 Desember 2026).
+
 Itulah butki, mengapa saya mengusung ide ini.
 
 ## **D.Solusi**
@@ -37,8 +38,8 @@ saat barang digunakan atau dibeli.
 ## **F.Rancangan Data**
 Pada Rancangan data saya akan menggunakan :
 1. id **char**          | penggunaan untuk kode nama barang (misal : M01 untuk Mie) 
-2. nama **char**        | penggunaan untuk nama barang itu sendiri (misal : sabun_mandi)
-3. stok **int**         | penggunaan untuk mengisi jumlah stok di setiap barang (misal : Mie --> '20')
+2. nama **char**        | penggunaan untuk nama barang itu sendiri (misal : sabun)
+3. stok **int**         | penggunaan untuk mengisi jumlah stok di setiap barang (misal : Mie --> '20')  
 4. batas_min **int**    | penggunaan untuk membatasi dan memberi peringatan apakah masih aman atau tidak stoknya.
 
 ## **G.Rancangan Sorting**
