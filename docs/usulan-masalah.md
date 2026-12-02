@@ -1,7 +1,6 @@
 ## Judul : Progam Monitoring Bahan Pokok Anak Kost
 ## Nama : Rangga Darma Eka Saputra_ MKB_1A
 
-
 ## **A.Ringkasan Masalah**
 Sering terjadi di kalangan anak kost, yaitu kehabisan barang kebutuhan dasar seperti (Sabun Mandi, beras,
 deterjen, dan barang pokok yang lain) secara mendadak. Jadi tidak adanya monitoring  secara berkala, maka
@@ -17,9 +16,9 @@ pada progam ini saya berfokus untuk mahasiswa yang tinggal sendiri ( anak Kost )
 Saya mewawancarai salah satu teman, yang letak kostnya dekat dengan kost saya, beliau mengatakan bahwa, ia pernah
 mengalami pada saat ingin memasak nasi untuk makan malam, dan memeriksa penyimpanan beras, ia baru sadar bahwa
 stok beras yang ia miliki sudah habis, dan beliau mengatakan juga bahwa :
-“Jadi biasanya tuh saya lupangecek stok kayak barang misalnya juga kayak tisu nih, saya sering pakai kan nah tapi
-gak ngecek nih udah sisa berapa nah lalu pas sudah habis kadang saya nggak sadar jadi pas habis,kadang kayak males
-beli lagi gitu soalnya lumayan jauhkan ke Alfa”( Kata teman kost saya, saat saya tanyakan, 1 Desember 2026)
+>“Jadi biasanya tuh saya lupangecek stok kayak barang misalnya juga kayak tisu nih, saya sering pakai kan nah tapi
+>gak ngecek nih udah sisa berapa nah lalu pas sudah habis kadang saya nggak sadar jadi pas habis,kadang kayak males
+>beli lagi gitu soalnya lumayan jauhkan ke Alfa”( Kata teman kost saya, saat saya tanyakan, 1 Desember 2026)
 Itulah butki, mengapa saya mengusung ide ini.
 
 ## **D.Solusi**
@@ -30,17 +29,17 @@ minimum, dan juga kita bisa memilih berapa stok dari salah satu barang tersebut.
 
 ## **E.Batasan**
 Batasan pada sisten ini, agar tetap realistis dan sesuai cakupan tugas, sebagai berikut :
-1.Sistem ini tidak dapat menghitung sisa uang bulanan
-2.sistem ini juga hanya untuk monitoring barang pokok 
-3.Pengurangan stok tidak berjalan otomatis setiap hari, melainkan harus diperbarui secara manual oleh pengguna
+1. Sistem ini tidak dapat menghitung sisa uang bulanan
+2. sistem ini juga hanya untuk monitoring barang pokok 
+3. Pengurangan stok tidak berjalan otomatis setiap hari, melainkan harus diperbarui secara manual oleh pengguna
 saat barang digunakan atau dibeli.
 
 ## **F.Rancangan Data**
 Pada Rancangan data saya akan menggunakan :
-1.id **char**       : penggunaan untuk kode nama barang (misal : M01 untuk Mie) 
-2.nama **char**     : penggunaan untuk nama barang itu sendiri (misal : sabun_mandi)
-3.stok **int**      : penggunaan untuk mengisi jumlah stok di setiap barang (misal : Mie --> '20')
-4.batas_min **int** : penggunaan untuk membatasi dan memberi peringatan apak aman atau tidak stok bahan baku.
+1. id **char**       | penggunaan untuk kode nama barang (misal : M01 untuk Mie) 
+2. nama **char**     | penggunaan untuk nama barang itu sendiri (misal : sabun_mandi)
+3. stok **int**      | penggunaan untuk mengisi jumlah stok di setiap barang (misal : Mie --> '20')
+4. batas_min **int** | penggunaan untuk membatasi dan memberi peringatan apak aman atau tidak stok bahan baku.
 
 ## **G.Rancangan Sorting**
 Menggunakan algoritma Bubble Sort secara ascending (dari nilai terkecil ke terbesar) berdasarkan atribut stok.
