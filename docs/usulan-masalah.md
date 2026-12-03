@@ -16,8 +16,8 @@ pada progam ini saya berfokus untuk mahasiswa yang tinggal sendiri ( anak Kost )
 Saya mewawancarai salah satu teman, yang letak kostnya dekat dengan kost saya, beliau mengatakan bahwa, ia pernah
 mengalami pada saat ingin memasak nasi untuk makan malam, dan memeriksa penyimpanan beras, ia baru sadar bahwa
 stok beras yang ia miliki sudah habis, dan beliau mengatakan juga bahwa :
->“Jadi biasanya tuh saya lupangecek stok kayak barang misalnya juga kayak tisu nih, saya sering pakai kan nah tapi
->gak ngecek nih udah sisa berapa nah lalu pas sudah habis kadang saya nggak sadar jadi pas habis,kadang kayak males
+>“Jadi biasanya tuh saya lupangecek stok, kayak barang misalnya kayak tisu nih, saya sering pakai kan, nah tapi
+>gak ngecek nih udah sisa berapa, nah lalu pas sudah habis, kadang saya nggak sadar, jadi pas habis kayak males
 >beli lagi gitu soalnya lumayan jauhkan ke Alfa”( Kata teman kost saya, saat saya tanyakan, 1 Desember 2026).
 
 Itulah butki, mengapa saya mengusung ide ini.
